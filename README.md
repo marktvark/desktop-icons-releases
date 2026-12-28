@@ -1,6 +1,6 @@
 # Desktop Icons releases
 
-![The tray menu, light and dark](menu.png)
+![Desktop Icons: your icons, back where you left them](DesktopIcons-hero.png)
 
 Builds of **Desktop Icons**, a small tray tool for Windows by Marek Veselý. It remembers where your desktop icons are
 and puts them back when Windows shuffles them, for example after docking a laptop. This repository holds only the
@@ -17,6 +17,8 @@ Windows may warn that the file isn't commonly downloaded (it isn't code-signed):
 ## Usage
 
 Right-click the pink icon next to the clock.
+
+![The tray menu, light and dark](menu.png)
 
 | Menu item | What it does |
 |---|---|
