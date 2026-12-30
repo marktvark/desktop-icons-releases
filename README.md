@@ -34,6 +34,7 @@ Each monitor setup has its own layouts.
 ## Update
 
 Choose **Exit** in the menu, replace `DesktopIcons.exe` with the new one and run it. Your layouts stay.
+Every [release](https://github.com/marktvark/desktop-icons-releases/releases) says what it brings.
 
 ## Uninstall
 
